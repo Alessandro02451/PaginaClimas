@@ -1,0 +1,146 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+body {
+  background-color: #f5f7fa;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* HEADER */
+
+.header {
+  background: #ffffff;
+  border-bottom: 1px solid #06e7e7;
+  padding: 15px 40px;
+}
+
+.headercontenido {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logoimg img {
+  height: 90px;
+  cursor: pointer;
+}
+
+.navsimple a {
+  margin-left: 30px;
+  text-decoration: none;
+  color: #222;
+  font-weight: 500;
+  position: relative;
+}
+
+.navsimple a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  background: #0077ff;
+  left: 0;
+  bottom: -5px;
+  transition: 0.3s;
+}
+
+.navsimple a:hover::after {
+  width: 100%;
+}
+
+/* FOOTER */
+
+.footer {
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 25px;
+  margin-top: 60px;
+}
+
+
+
+
+
+
+.formulario {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+table {
+  border-collapse: collapse;
+  width: 700px;
+  background: #f0f9ff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+th {
+  background: #006a97;
+  color: white;
+  padding: 15px;
+  font-size: 22px;
+}
+
+td {
+  font-size: 20px;
+  padding: 10px;
+}
+
+label {
+  font-weight: bold;
+  color: #0369a1;
+}
+
+input, textarea {
+  width: 80%;
+  padding: 8px;
+  border: 1px solid #1b96b4;
+  border-radius: 6px;
+  outline: none;
+  border-style: double;
+}
+
+input:focus, textarea:focus {
+  border-color: #38bdf8;
+  box-shadow: 0 0 5px rgba(56,189,248,0.5);
+}
+
+.boton {
+  text-align: center;
+}
+
+button {
+  background: #38bdf8;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+button:hover {
+  background: #026897;
+}
+
+
+#tonelaje{
+    align-items: left;
+    width: 20px;
+}
+
+#voltaje{
+    align-items: left;
+    width: 20px;
+}
